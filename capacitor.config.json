@@ -1,0 +1,7 @@
+{
+  "appId": "com.kosmodrom.game",
+  "appName": "КОСМОДРОМ",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "android": { "allowMixedContent": false }
+}
